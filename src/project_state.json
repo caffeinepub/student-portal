@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a student portal / student tracker web app with a login gate, student detail storage, task reminders, and data backup.",
+  "architectural_notes": [
+    "Use browser localStorage for persisting student records keyed by student code.",
+    "Persist last reminder alert date in localStorage (e.g., lastAlert) to avoid repeat alerts per day.",
+    "Provide local backup by exporting localStorage contents to a downloadable JSON file."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-student-portal-single-page-ui-with-navigation-tabs-or-side-menu-for-1-student-details-2-tasks-reminders-and-3-backup-export",
+      "title": "Create a Student Portal single-page UI with navigation (tabs or side menu) for: (1) Student Details, (2) Tasks & Reminders, and (3) Backup/Export.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-student-details-form-fields-student-code-string-application-year-number-name-country-program-coordinator-and-a-save-action-that-stores-the-student-record-in-browser-localstorage-keyed-by-student-code-then-shows-a-confirmation-alert-that-includes-the-saved-year-value",
+      "title": "Implement Student Details form fields: Student Code (string), Application Year (number), Name, Country, Program, Coordinator; and a Save action that stores the student record in browser localStorage keyed by Student Code, then shows a confirmation alert that includes the saved year value.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-tasks-reminders-allow-creating-listing-and-marking-tasks-as-completed-each-task-must-support-text-required-optional-due-date-and-completed-status-implement-a-reminder-alert-for-tasks-that-have-a-due-date-are-not-completed-and-are-due-today-or-earlier-this-reminder-must-show-at-most-once-per-calendar-day",
+      "title": "Implement Tasks & Reminders: allow creating, listing, and marking tasks as completed. Each task must support text (required), optional due date, and completed status. Implement a reminder alert for tasks that have a due date, are not completed, and are due today or earlier; this reminder must show at most once per calendar day.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-backup-export-provide-a-ui-control-to-export-all-current-localstorage-key-value-pairs-to-a-downloaded-json-file-named-exactly-student-tracker-backup-json",
+      "title": "Implement Backup/Export: provide a UI control to export all current localStorage key/value pairs to a downloaded JSON file named exactly \"student_tracker_backup.json\".",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-adopt-a-coherent-distinct-visual-theme-for-the-student-portal-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-all-sections-do-not-use-a-blue-purple-primary-palette",
+      "title": "Adopt a coherent, distinct visual theme for the Student Portal (colors, typography, spacing, and component styling) and apply it consistently across all sections. Do not use a blue/purple primary palette.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-login-screen-that-requires-a-username-and-password-before-the-user-can-access-any-student-portal-content-student-details-tasks-reminders-backup-export",
+      "title": "Add a login screen that requires a username and password before the user can access any Student Portal content (Student Details, Tasks & Reminders, Backup & Export).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-a-default-login-username-and-password-for-the-app-single-admin-style-login-and-make-the-credential-values-easy-to-change-in-one-place-in-the-frontend-codebase",
+      "title": "Provide a default login username and password for the app (single admin-style login) and make the credential values easy to change in one place in the frontend codebase.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-persist-login-state-in-the-browser-so-that-an-authenticated-user-remains-logged-in-across-page-refreshes-until-they-explicitly-log-out",
+      "title": "Persist login state in the browser so that an authenticated user remains logged in across page refreshes until they explicitly log out.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a Student Portal (student tracker) web app",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Allow saving student details (code, year, name, country, program, coordinator) to localStorage with confirmation alert",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement task reminder alerts for pending tasks with due dates (show at most once per day)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add backup/export feature to download all localStorage data as JSON (e.g., student_tracker_backup.json)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add a login screen requiring a username and password before accessing the student portal",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Student portal",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

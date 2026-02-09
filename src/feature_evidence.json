@@ -1,0 +1,63 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-login-screen-that-requires-a-username-and-password-before-the-user-can-access-any-student-portal-content-student-details-tasks-reminders-backup-export",
+      "featureTitle": "Add a login screen that requires a username and password before the user can access any Student Portal content (Student Details, Tasks & Reminders, Backup & Export).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/auth/useLocalAuth.ts",
+        "frontend/src/features/auth/LoginScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-provide-a-default-login-username-and-password-for-the-app-single-admin-style-login-and-make-the-credential-values-easy-to-change-in-one-place-in-the-frontend-codebase",
+      "featureTitle": "Provide a default login username and password for the app (single admin-style login) and make the credential values easy to change in one place in the frontend codebase.",
+      "files": [
+        "frontend/src/auth/credentials.ts",
+        "frontend/src/auth/useLocalAuth.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-persist-login-state-in-the-browser-so-that-an-authenticated-user-remains-logged-in-across-page-refreshes-until-they-explicitly-log-out",
+      "featureTitle": "Persist login state in the browser so that an authenticated user remains logged in across page refreshes until they explicitly log out.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/auth/useLocalAuth.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

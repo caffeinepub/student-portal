@@ -1,0 +1,91 @@
+{
+  "kind": "build_request",
+  "title": "Add username/password login gate before accessing the student portal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Add a login screen that requires a username and password before the user can access any Student Portal content (Student Details, Tasks & Reminders, Backup & Export).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-7"
+        ],
+        "quotes": [
+          "please provide a username and pw for login",
+          "we need to put a login name and pw first"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the app loads and the user is not authenticated, only a login form is visible and the tabs/panels are not accessible.",
+        "The login form includes fields for username and password and a clear submit action.",
+        "Submitting invalid credentials shows an English error message and does not unlock the portal.",
+        "Submitting valid credentials unlocks the portal and shows the existing Student Portal UI."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Provide a default login username and password for the app (single admin-style login) and make the credential values easy to change in one place in the frontend codebase.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-7"
+        ],
+        "quotes": [
+          "please provide a username and pw for login",
+          "we need to put a login name and pw first"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app has exactly one set of valid credentials (one username + one password).",
+        "The default credentials are defined centrally (not duplicated across multiple components/files).",
+        "A developer can change the default username/password by editing a single location in the frontend code."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Persist login state in the browser so that an authenticated user remains logged in across page refreshes until they explicitly log out.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "we need to put a login name and pw first"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After a successful login, refreshing the page keeps the user authenticated and shows the portal without re-entering credentials.",
+        "A Logout control is available from within the portal UI (e.g., header) and logs the user out.",
+        "After logout, the app returns to the login screen and the portal content is no longer accessible without logging in again."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (Shadcn UI components must be composed, not modified).",
+    "Do not modify any frontend immutable paths listed in SYSTEM_CONTEXT (e.g., frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
+    "Keep existing localStorage-based student/task/reminder/backup behavior unchanged aside from adding authentication gating."
+  ],
+  "nonGoals": [
+    "Implementing secure, production-grade authentication/authorization (e.g., password hashing, account recovery, rate limiting).",
+    "Supporting multiple users or per-student accounts.",
+    "Adding or changing backend (Motoko) authentication logic.",
+    "Integrating third-party authentication providers (including Internet Identity) as the primary login mechanism for this request."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

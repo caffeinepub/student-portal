@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with warm amber/orange OKLCH color theme for education, supporting both light and dark modes with consistent design tokens.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts, soft shadows, and the amber/orange color palette mapped to semantic tokens.",
+  "frontend/src/App.tsx": "Main application component that gates the Student Portal behind authentication, showing LoginScreen when logged out and the full portal with logout button in header when authenticated.",
+  "frontend/src/features/student-tracker/types.ts": "TypeScript interfaces for Student (code, year, name, country, program, coordinator) and Task (id, text, optional date, completed status).",
+  "frontend/src/features/student-tracker/storage.ts": "localStorage helper functions for saving/loading student records, tasks, reminder tracking (last alert date), and exporting all data for backup.",
+  "frontend/src/features/student-tracker/StudentDetailsPanel.tsx": "Student details form with validation, six input fields (code required, year, name, country, program, coordinator), and save action that triggers confirmation alert with year.",
+  "frontend/src/features/student-tracker/TasksRemindersPanel.tsx": "Task management interface with add task form (text required, optional due date), task list with completion toggle, and once-per-day reminder alerts for overdue/due tasks.",
+  "frontend/src/features/student-tracker/BackupExportPanel.tsx": "Backup/export interface with a single button that downloads all localStorage data as student_tracker_backup.json file.",
+  "frontend/src/auth/credentials.ts": "Centralized default username and password configuration for the Student Portal login system, designed to be easily editable in one location.",
+  "frontend/src/auth/useLocalAuth.ts": "Custom React hook managing authentication state with localStorage persistence, credential validation against default credentials, and login/logout functionality.",
+  "frontend/src/features/auth/LoginScreen.tsx": "Login form component with username/password fields, error display, loading states, and submission handling using shadcn/ui Card, Input, Label, Button, and Alert components."
+}

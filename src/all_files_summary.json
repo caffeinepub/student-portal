@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Lists implemented features, associated files, components, test IDs, and confidence metadata.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing the purpose of key frontend source files.",
+  "frontend/index.css": "Tailwind base stylesheet defining design tokens and light/dark theme variables.",
+  "frontend/index.html": "HTML root document bootstrapping the React app via main.tsx.",
+  "frontend/src/App.tsx": "Main app component that handles auth gating and displays student details, tasks, and backup panels.",
+  "frontend/src/auth/credentials.ts": "Exports the default username and password used for login.",
+  "frontend/src/auth/useLocalAuth.ts": "React hook that manages login/logout and persists auth state in localStorage.",
+  "frontend/src/features/auth/LoginScreen.tsx": "Login form with validation, error display, and loading state using shadcn UI components.",
+  "frontend/src/features/student-tracker/BackupExportPanel.tsx": "Exports all saved student portal data to a downloadable JSON backup file.",
+  "frontend/src/features/student-tracker/storage.ts": "Utility functions for saving/loading students, tasks, and reminder metadata in localStorage.",
+  "frontend/src/features/student-tracker/StudentDetailsPanel.tsx": "Form for entering and saving student information with validation and localStorage persistence.",
+  "frontend/src/features/student-tracker/TasksRemindersPanel.tsx": "React component managing task creation, display, completion toggling, and daily reminder alerts using localStorage.",
+  "frontend/src/features/student-tracker/types.ts": "Defines Student and Task TypeScript interfaces used across the student tracker features.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor instance, refreshing when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity authentication, login state, and identity persistence.",
+  "frontend/src/index.css": "Tailwind CSS base/theme definitions and custom color variables for the app's visual styling.",
+  "frontend/src/main.tsx": "App entry file initializing React, QueryClient, InternetIdentityProvider, and loading global styles.",
+  "frontend/tailwind.config.js": "Tailwind configuration enabling theme extensions, custom colors, fonts, and plugins.",
+  "project_state.json": "Metadata describing project requirements, existing features, architecture notes, and versioned state."
+}
